@@ -219,4 +219,6 @@ __marimo__/
 
 # Other
 *.parquet
-*.npx
+*.npy
+*.json
+config.py
